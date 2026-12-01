@@ -1,0 +1,370 @@
+{
+ "seal": {
+  "day": "2026-11-30",
+  "first_seq": 1441,
+  "last_seq": 1475,
+  "entries": 35,
+  "head_hash": "fe50b959b80518a09d4ec9c402ea2e3507c8459895b67d295b3dfdf8153f4871",
+  "merkle_root": "35ffe8e7faa05e0c90cdf00be02bf0a075e4abbea0837d369ab652142ace0760",
+  "merkle_leaves": 35,
+  "sealed_at": "2026-12-01T00:00:01.858Z",
+  "archive_url": "https://web.archive.org/web/20261201000007/https://signathing.com/transparency/2026-11-30",
+  "ots_url": "https://signathing.com/api/evidence/days/2026-11-30.ots",
+  "ots_bitcoin_height": null,
+  "x_post_url": "https://x.com/Signathing/status/2127553355337638343"
+ },
+ "entry_hash_formula": "sha256(prev_hash + '\\n' + seq + '\\n' + at + '\\n' + type + '\\n' + fingerprint + '\\n' + detail_hash)",
+ "merkle_formula": "RFC 6962: leaf = sha256(0x00 || entry_hash_bytes), node = sha256(0x01 || left || right), split at the largest power of two below n; leaves are the day's entry hashes in seq order",
+ "entries": [
+  {
+   "seq": 1441,
+   "at": "2026-11-30T00:50:55.473Z",
+   "type": "created",
+   "fingerprint": "08f8192adc8525e94fe9b3bf93f6cbd122913d5beeb01ff883431e12bea827cd",
+   "detail_hash": "df9ee1e1da4e6e2345f1ae33c582f359e5ec39805807001002eec7b52227988a",
+   "prev_hash": "92ef50f15047a908bcb4dacc1c849b0146afbc3a97d6e1c912d969cfd802fec3",
+   "hash": "971e08cf3e4f6e063c1de76401a06442e0b7e6625ad1382202287310f28094cd",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1442,
+   "at": "2026-11-30T00:50:55.473Z",
+   "type": "sent",
+   "fingerprint": "08f8192adc8525e94fe9b3bf93f6cbd122913d5beeb01ff883431e12bea827cd",
+   "detail_hash": "03813495258a27e089ffcf2a1317b8e7753459f8afb27df8b8da18dd8be3bebb",
+   "prev_hash": "971e08cf3e4f6e063c1de76401a06442e0b7e6625ad1382202287310f28094cd",
+   "hash": "b25e2fb98ea23a309b7a6c6c61aac4bab4ede3c8813fcf4b3a5cd12a0b6eba09",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1443,
+   "at": "2026-11-30T00:50:59.942Z",
+   "type": "text_delivered",
+   "fingerprint": "08f8192adc8525e94fe9b3bf93f6cbd122913d5beeb01ff883431e12bea827cd",
+   "detail_hash": "7b40a04148d98353be2cee341aed334ad065ce35596ec660369661794e9f07e8",
+   "prev_hash": "b25e2fb98ea23a309b7a6c6c61aac4bab4ede3c8813fcf4b3a5cd12a0b6eba09",
+   "hash": "da09cf7d8227e1495e5fc26b991c909ba2516bb0dd6cd2a491b32c6c022e351d",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1444,
+   "at": "2026-11-30T00:55:10.938Z",
+   "type": "created",
+   "fingerprint": "35fb7edd5661d68e8ea26a92ff9befa0c64837b5835ad2297b1d779802f475b5",
+   "detail_hash": "cda0e33e0a6603c9d05b08d09dbe9890f1c7a4a790406b3014ee720efb329da7",
+   "prev_hash": "da09cf7d8227e1495e5fc26b991c909ba2516bb0dd6cd2a491b32c6c022e351d",
+   "hash": "8ce6b3cc77d0a3a20c0d1f860890cefa559c286e4923d97f7105f5cff7ad2956",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1445,
+   "at": "2026-11-30T00:55:10.938Z",
+   "type": "sent",
+   "fingerprint": "35fb7edd5661d68e8ea26a92ff9befa0c64837b5835ad2297b1d779802f475b5",
+   "detail_hash": "e952b77e6874321cc726bf6fff32591d616b98dfb7ab19acfe40408c95bc69d4",
+   "prev_hash": "8ce6b3cc77d0a3a20c0d1f860890cefa559c286e4923d97f7105f5cff7ad2956",
+   "hash": "f4694419ec83de4843ee00e8d80f04fdef6591004fb4ab8df050dd667a5bebaf",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1446,
+   "at": "2026-11-30T00:55:15.904Z",
+   "type": "text_delivered",
+   "fingerprint": "35fb7edd5661d68e8ea26a92ff9befa0c64837b5835ad2297b1d779802f475b5",
+   "detail_hash": "1ec2be0cabbe23cef3df0b7b585c212873da283f4c9a5d5c3b9718a9af864164",
+   "prev_hash": "f4694419ec83de4843ee00e8d80f04fdef6591004fb4ab8df050dd667a5bebaf",
+   "hash": "cd9f59cf528a70f550c4e5f41fad8a2b73d005ce2b83fd2add693c0294243a20",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1447,
+   "at": "2026-11-30T00:55:37.710Z",
+   "type": "viewed",
+   "fingerprint": "35fb7edd5661d68e8ea26a92ff9befa0c64837b5835ad2297b1d779802f475b5",
+   "detail_hash": "762f87f7d8cb1b2267d7bd265a5fc4ade7870b87695d43ae9dcb51f61828bde3",
+   "prev_hash": "cd9f59cf528a70f550c4e5f41fad8a2b73d005ce2b83fd2add693c0294243a20",
+   "hash": "1d4686af96c6f1a3fba72a282297ffbb7b6468a76224d012caa6c7fcebd8d7c5",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1448,
+   "at": "2026-11-30T00:56:15.989Z",
+   "type": "consented",
+   "fingerprint": "35fb7edd5661d68e8ea26a92ff9befa0c64837b5835ad2297b1d779802f475b5",
+   "detail_hash": "cf3a58737114140c8654006fc30543cf56111e33347c841974c94a2dd04e8caa",
+   "prev_hash": "1d4686af96c6f1a3fba72a282297ffbb7b6468a76224d012caa6c7fcebd8d7c5",
+   "hash": "820820a27d940772614da6b882a0f5365e54600b7f290baf488570b3918c5b90",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1449,
+   "at": "2026-11-30T00:56:15.989Z",
+   "type": "signed",
+   "fingerprint": "35fb7edd5661d68e8ea26a92ff9befa0c64837b5835ad2297b1d779802f475b5",
+   "detail_hash": "4bd1da38d23f6a1cea2bb150789a76fd19ea0fda867618166e06b0d8061d0620",
+   "prev_hash": "820820a27d940772614da6b882a0f5365e54600b7f290baf488570b3918c5b90",
+   "hash": "e59ac9d1fd866cfa2e5d161d84da88eb911b6459c6a14e75e344d27c6d49bf07",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1450,
+   "at": "2026-11-30T00:56:17.576Z",
+   "type": "sent",
+   "fingerprint": "35fb7edd5661d68e8ea26a92ff9befa0c64837b5835ad2297b1d779802f475b5",
+   "detail_hash": "a610a45719502848c999bd83afa50326861fe2758c01a2bc4dd7eeb6948e4f24",
+   "prev_hash": "e59ac9d1fd866cfa2e5d161d84da88eb911b6459c6a14e75e344d27c6d49bf07",
+   "hash": "4c5b57b452f8ec8a5ba5245ff48f19589bd8347ac347b896a2fdfb03e2f6aecc",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1451,
+   "at": "2026-11-30T00:56:35.516Z",
+   "type": "viewed",
+   "fingerprint": "35fb7edd5661d68e8ea26a92ff9befa0c64837b5835ad2297b1d779802f475b5",
+   "detail_hash": "f14f33416899c86368dc1628888b59e9826bff33501abd19c672abb0e8c4c841",
+   "prev_hash": "4c5b57b452f8ec8a5ba5245ff48f19589bd8347ac347b896a2fdfb03e2f6aecc",
+   "hash": "bc560580ff64bf2c86234f7e488954cc1cfd093587ffdce452d7249ace4da2ac",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1452,
+   "at": "2026-11-30T00:57:09.921Z",
+   "type": "consented",
+   "fingerprint": "35fb7edd5661d68e8ea26a92ff9befa0c64837b5835ad2297b1d779802f475b5",
+   "detail_hash": "2f48012197efee37b1b6789f08a094ef9865d9fe091dafe06731bfc40103d4fa",
+   "prev_hash": "bc560580ff64bf2c86234f7e488954cc1cfd093587ffdce452d7249ace4da2ac",
+   "hash": "7ef8a697b486372d66636c8b2fdbbf19061739de841f3a684eea3af56664d152",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1453,
+   "at": "2026-11-30T00:57:09.921Z",
+   "type": "signed",
+   "fingerprint": "35fb7edd5661d68e8ea26a92ff9befa0c64837b5835ad2297b1d779802f475b5",
+   "detail_hash": "dcc58081716eb0c2555e985b86c46e6b4b5c01ccc4a0d62f93a5a56bc2336e18",
+   "prev_hash": "7ef8a697b486372d66636c8b2fdbbf19061739de841f3a684eea3af56664d152",
+   "hash": "73c550ae7cc7fc77c0e2b5fb1b99b856965b8099d59ab6654d6ece6af1195138",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1454,
+   "at": "2026-11-30T00:57:12.225Z",
+   "type": "completed",
+   "fingerprint": "35fb7edd5661d68e8ea26a92ff9befa0c64837b5835ad2297b1d779802f475b5",
+   "detail_hash": "035a8d319f56fafcd689d5b6db836497928b5d4300ee5b2a7d1094df1cb6e475",
+   "prev_hash": "73c550ae7cc7fc77c0e2b5fb1b99b856965b8099d59ab6654d6ece6af1195138",
+   "hash": "e17de87177b45249174ddc889a4deb68b3d54f97886fbbd3646ee042e0adf7f0",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1455,
+   "at": "2026-11-30T00:57:42.729Z",
+   "type": "viewed",
+   "fingerprint": "35fb7edd5661d68e8ea26a92ff9befa0c64837b5835ad2297b1d779802f475b5",
+   "detail_hash": "60dd48cfb202f648b471111034a7d172e21eb19a6e86bbc835dbc8b72d34c0e0",
+   "prev_hash": "e17de87177b45249174ddc889a4deb68b3d54f97886fbbd3646ee042e0adf7f0",
+   "hash": "a79fc153c7772922dd08195abf7507d4c7c60710a0660bc8eca8f05d2010698f",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1456,
+   "at": "2026-11-30T03:21:51.037Z",
+   "type": "viewed",
+   "fingerprint": "08f8192adc8525e94fe9b3bf93f6cbd122913d5beeb01ff883431e12bea827cd",
+   "detail_hash": "c8c26ace0500cfd6e3ddf9519c534bd7e96dd37e7a90c1b64bbbf5100be82415",
+   "prev_hash": "a79fc153c7772922dd08195abf7507d4c7c60710a0660bc8eca8f05d2010698f",
+   "hash": "f18498ce7d8e6c3cc449eb440832e628f30e7bdc974b595fb3c1e81916bf0abe",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1457,
+   "at": "2026-11-30T05:20:04.627Z",
+   "type": "reminder_sent",
+   "fingerprint": "e9c3f9f801eba80a16c58fc5d377a5a5ab4caf5066a779d61d9f9a5fdaf3346a",
+   "detail_hash": "82dc763e00df804f6e1f3b67f5bf5098afd3a723950da35f53d828f4ab0ba5df",
+   "prev_hash": "f18498ce7d8e6c3cc449eb440832e628f30e7bdc974b595fb3c1e81916bf0abe",
+   "hash": "907273fdef197254ed9275257d1ba8d11ed132dffcc258988ca5312c0bd3cf6f",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1458,
+   "at": "2026-11-30T05:20:05.032Z",
+   "type": "reminder_sent",
+   "fingerprint": "e9c3f9f801eba80a16c58fc5d377a5a5ab4caf5066a779d61d9f9a5fdaf3346a",
+   "detail_hash": "9c497149b247e404663434d574348c5a5cc682038cc74bcced84e20eb02e1892",
+   "prev_hash": "907273fdef197254ed9275257d1ba8d11ed132dffcc258988ca5312c0bd3cf6f",
+   "hash": "37045856a896b4b2de1724f3e473f6d65a0ad5e10a74d51c3933eb0254cde1a7",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1459,
+   "at": "2026-11-30T05:20:07.289Z",
+   "type": "text_delivered",
+   "fingerprint": "e9c3f9f801eba80a16c58fc5d377a5a5ab4caf5066a779d61d9f9a5fdaf3346a",
+   "detail_hash": "bef029807d4c9612167052f3997e534aa69eb983b3998a5ee386ad4fb1209e76",
+   "prev_hash": "37045856a896b4b2de1724f3e473f6d65a0ad5e10a74d51c3933eb0254cde1a7",
+   "hash": "e7443d0c0dc414cfd0f47a590bc05e6f9299d6d8f7c11f62790ec8b6314a71d1",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1460,
+   "at": "2026-11-30T05:20:07.610Z",
+   "type": "text_delivered",
+   "fingerprint": "e9c3f9f801eba80a16c58fc5d377a5a5ab4caf5066a779d61d9f9a5fdaf3346a",
+   "detail_hash": "17bb637460d7158eceeffa753dc7690d2a114dcc873663b117e0b872bece4fce",
+   "prev_hash": "e7443d0c0dc414cfd0f47a590bc05e6f9299d6d8f7c11f62790ec8b6314a71d1",
+   "hash": "01e964c56b9ba98c6ebd98f9b2b95941c4f922a2212d637eabb5ddc8b73055d2",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1461,
+   "at": "2026-11-30T07:21:32.136Z",
+   "type": "created",
+   "fingerprint": "ec121bee079732566ce6591c1f186eec93aa45eea38f5abdb17a9d8949c0fd11",
+   "detail_hash": "e2d1bc952a4fdb0bc03427f1176fa5f2efe016a15e0f957860273f074b3afccd",
+   "prev_hash": "01e964c56b9ba98c6ebd98f9b2b95941c4f922a2212d637eabb5ddc8b73055d2",
+   "hash": "05f8172d32b7ab2dfe5a5e0f1e5ffb2e6c65d47d6067cad42e8021695dbabe0f",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1462,
+   "at": "2026-11-30T07:21:32.136Z",
+   "type": "sent",
+   "fingerprint": "ec121bee079732566ce6591c1f186eec93aa45eea38f5abdb17a9d8949c0fd11",
+   "detail_hash": "b572fa251b967e585b62086749868d2287b0c735fd40e2c96507ab42b463c1b5",
+   "prev_hash": "05f8172d32b7ab2dfe5a5e0f1e5ffb2e6c65d47d6067cad42e8021695dbabe0f",
+   "hash": "d674bbf173698694a8002f51848e97b22114aed6d68149815a423e610d658909",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1463,
+   "at": "2026-11-30T07:21:58.869Z",
+   "type": "viewed",
+   "fingerprint": "ec121bee079732566ce6591c1f186eec93aa45eea38f5abdb17a9d8949c0fd11",
+   "detail_hash": "710868d3ec049f937b90ffd29e7205612d67a818f5275b61baa3f58f430822df",
+   "prev_hash": "d674bbf173698694a8002f51848e97b22114aed6d68149815a423e610d658909",
+   "hash": "eeb668eb76a933bce02842579507f6f1c45b15ffdb8647dd3938ffc17cfc17ac",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1464,
+   "at": "2026-11-30T07:24:04.378Z",
+   "type": "consented",
+   "fingerprint": "ec121bee079732566ce6591c1f186eec93aa45eea38f5abdb17a9d8949c0fd11",
+   "detail_hash": "852794325effe0ac4ee5249ecbddbc5e52bbb597f41e2f2f533cc777d2f338f5",
+   "prev_hash": "eeb668eb76a933bce02842579507f6f1c45b15ffdb8647dd3938ffc17cfc17ac",
+   "hash": "4ed2ab0178e92a229fea2ef1042f28df0112be66f7dc8c9d93190f0d299cab19",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1465,
+   "at": "2026-11-30T07:24:04.378Z",
+   "type": "signed",
+   "fingerprint": "ec121bee079732566ce6591c1f186eec93aa45eea38f5abdb17a9d8949c0fd11",
+   "detail_hash": "16161b623d11e61ea83550a9c8084134cfd1fde2a470a664eea9eb2a97964b01",
+   "prev_hash": "4ed2ab0178e92a229fea2ef1042f28df0112be66f7dc8c9d93190f0d299cab19",
+   "hash": "a11d37bb24829043d9342fd89331f3dcb1d1c7efe2dc5827135d8e1ab350e557",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1466,
+   "at": "2026-11-30T07:24:05.448Z",
+   "type": "sent",
+   "fingerprint": "ec121bee079732566ce6591c1f186eec93aa45eea38f5abdb17a9d8949c0fd11",
+   "detail_hash": "461593baaf1334cabc1d9ce7eb3d8f27f497b83548cc403268ce2bed551fc5cc",
+   "prev_hash": "a11d37bb24829043d9342fd89331f3dcb1d1c7efe2dc5827135d8e1ab350e557",
+   "hash": "5aaabb39678427cf17bfeb249d0cf366e7ff5644bc4291ec64d70f9ac2ce16cc",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1467,
+   "at": "2026-11-30T07:24:31.229Z",
+   "type": "host_session_started",
+   "fingerprint": "ec121bee079732566ce6591c1f186eec93aa45eea38f5abdb17a9d8949c0fd11",
+   "detail_hash": "6288c3e4591cd484d6d8c73bef02ec242a72c3cd8e7356af75f580661074c2e2",
+   "prev_hash": "5aaabb39678427cf17bfeb249d0cf366e7ff5644bc4291ec64d70f9ac2ce16cc",
+   "hash": "d05419084b9d9700307f504de42b69ee9be98cbd384284592c2e45e011a1ae85",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1468,
+   "at": "2026-11-30T07:24:34.460Z",
+   "type": "host_attested",
+   "fingerprint": "ec121bee079732566ce6591c1f186eec93aa45eea38f5abdb17a9d8949c0fd11",
+   "detail_hash": "63b21f185573c7dee9660793fbbfb6958bbcd16e7b8c84d8f387c4b6f71559a3",
+   "prev_hash": "d05419084b9d9700307f504de42b69ee9be98cbd384284592c2e45e011a1ae85",
+   "hash": "fde5e4cf9a0d8d2d418cf35e83d99c98c76d9492f109d1374e3b23800a2413d2",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1469,
+   "at": "2026-11-30T07:24:37.810Z",
+   "type": "viewed",
+   "fingerprint": "ec121bee079732566ce6591c1f186eec93aa45eea38f5abdb17a9d8949c0fd11",
+   "detail_hash": "a4b1d110af3f250f467e3cbe6513def5b4385d3a7a26c07ea28054b3857f432d",
+   "prev_hash": "fde5e4cf9a0d8d2d418cf35e83d99c98c76d9492f109d1374e3b23800a2413d2",
+   "hash": "c80bfdb9d0514d4a960fca973929f08daceb2e864b3de5888105daee03aa4695",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1470,
+   "at": "2026-11-30T16:08:12.699Z",
+   "type": "reminder_sent",
+   "fingerprint": "4884c3ac3236e50053cee64fe56effdaed92e5a9ea884b56218bfdeda7e1bd91",
+   "detail_hash": "6203f62848cb5330922da2620cdfc364f0e3288c49961d262bd112007b40fb17",
+   "prev_hash": "c80bfdb9d0514d4a960fca973929f08daceb2e864b3de5888105daee03aa4695",
+   "hash": "61841f379f76293d36df7f9f0829fb4e062a0204f831b7226e789dde88d14074",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1471,
+   "at": "2026-11-30T16:20:04.216Z",
+   "type": "reminder_sent",
+   "fingerprint": "bf24a06b8298de23f9be029d91092bd5629d59734f7d612ca5bcb6cdd98a2a40",
+   "detail_hash": "ccf846ceeee9adc38ca3ad584174fb0742ff77419bacf3d14c9d82233e5084e8",
+   "prev_hash": "61841f379f76293d36df7f9f0829fb4e062a0204f831b7226e789dde88d14074",
+   "hash": "a5f258e8c033c6d5603871091fbf0d8cd3ee9ebed767ffba887c656e0c03e9a0",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1472,
+   "at": "2026-11-30T16:20:08.286Z",
+   "type": "text_delivered",
+   "fingerprint": "bf24a06b8298de23f9be029d91092bd5629d59734f7d612ca5bcb6cdd98a2a40",
+   "detail_hash": "3b3fdb5392e670b2d95f531b5ccfb857cf028180f234785fa99e4f7d459c5046",
+   "prev_hash": "a5f258e8c033c6d5603871091fbf0d8cd3ee9ebed767ffba887c656e0c03e9a0",
+   "hash": "2bf4bbfb68c367e2454b8c1e8f2b6d5bc2acc1524b64cbbf1fd765bfd5570c01",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1473,
+   "at": "2026-11-30T19:00:07.068Z",
+   "type": "reminder_sent",
+   "fingerprint": "e31ec7c9ddf10b07808defd19816a9f6b870188c42320ef3db662b190220c8a2",
+   "detail_hash": "ed9136c1b190515e0bc0f635afb5ccbc6467ce34d71881fd77ecbbe0aac0b499",
+   "prev_hash": "2bf4bbfb68c367e2454b8c1e8f2b6d5bc2acc1524b64cbbf1fd765bfd5570c01",
+   "hash": "5f2952f0b1d6af896ba248db9a5496c1450e479cafd59cc49a21c6a7e8797b54",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1474,
+   "at": "2026-11-30T19:00:10.253Z",
+   "type": "text_delivered",
+   "fingerprint": "e31ec7c9ddf10b07808defd19816a9f6b870188c42320ef3db662b190220c8a2",
+   "detail_hash": "c3a409032d69147571dd8f6997d3872d71aa37c2803a7d13bde2ba4694a37b0e",
+   "prev_hash": "5f2952f0b1d6af896ba248db9a5496c1450e479cafd59cc49a21c6a7e8797b54",
+   "hash": "74efda9038c9e8ab0e89fda5fc5e9c2341ac685069c326419f4e5eea94bed3a4",
+   "day": "2026-11-30"
+  },
+  {
+   "seq": 1475,
+   "at": "2026-11-30T23:36:11.910Z",
+   "type": "reminder_sent",
+   "fingerprint": "4884c3ac3236e50053cee64fe56effdaed92e5a9ea884b56218bfdeda7e1bd91",
+   "detail_hash": "b3413fa264c91abc6c45ccfb2c9c68b267f95a504fce0259deaaf168367c8162",
+   "prev_hash": "74efda9038c9e8ab0e89fda5fc5e9c2341ac685069c326419f4e5eea94bed3a4",
+   "hash": "fe50b959b80518a09d4ec9c402ea2e3507c8459895b67d295b3dfdf8153f4871",
+   "day": "2026-11-30"
+  }
+ ]
+}
